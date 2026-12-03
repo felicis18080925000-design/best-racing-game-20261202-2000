@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunline GP</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<canvas id="game" aria-label="Sunline GP: a 3D circuit racing game"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="hud-left">
+    <div class="big-row">
+      <div id="hud-lap" class="big"></div>
+      <div id="hud-pos" class="big"></div>
+    </div>
+    <div class="times">
+      <div><span>RACE</span><b id="hud-time"></b></div>
+      <div><span>LAP</span><b id="hud-laptime"></b></div>
+      <div><span>BEST</span><b id="hud-best"></b></div>
+    </div>
+    <div id="tower"></div>
+  </div>
+  <div id="hud-right">
+    <div id="hud-money"></div>
+    <div id="hud-track"></div>
+    <div id="toasts"></div>
+  </div>
+  <canvas id="minimap" width="230" height="200"></canvas>
+  <canvas id="speedo" width="230" height="230"></canvas>
+  <div id="lights"><i class="lamp"></i><i class="lamp"></i><i class="lamp"></i><i class="lamp"></i><i class="lamp"></i></div>
+  <div id="callout" class="callout"></div>
+  <div id="callout-sub" class="callout-sub"></div>
+  <div id="wrongway">WRONG WAY</div>
+</div>
+
+<div id="menu" class="hidden"></div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
